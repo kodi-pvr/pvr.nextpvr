@@ -5,17 +5,17 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
-"Report-Msgid-Bugs-To: https://github.com/xbmc/xbmc/issues/\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-05-14 16:38+0000\n"
-"Last-Translator: Christian Gade <gade@kodi.tv>\n"
+"PO-Revision-Date: 2026-12-10 01:07+0000\n"
+"Last-Translator: Xean <xeanhort007@gmail.com>\n"
 "Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-nextpvr/ca_es/>\n"
 "Language: ca_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.17.1\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi frontend for the NextPVR"
@@ -31,11 +31,11 @@ msgstr "Això és un treball en curs. Utilitzeu-lo sota la vostra responsabilita
 
 msgctxt "#30000"
 msgid "NextPVR hostname"
-msgstr ""
+msgstr "Nom d'amfitrió de NextPVR"
 
 msgctxt "#30001"
 msgid "NextPVR port (usually 8866)"
-msgstr ""
+msgstr "Port de NextPVR (normalment 8866)"
 
 msgctxt "#30002"
 msgid "NextPVR PinCode"
@@ -43,19 +43,19 @@ msgstr "Codi PIN del NextPVR"
 
 msgctxt "#30003"
 msgid "Enable timeshift with live TV"
-msgstr ""
+msgstr "Habilita els salts en el temps amb la TV en directe"
 
 msgctxt "#30603"
 msgid "Open settings dialog for inputstream.ffmpegdirect for modification of timeshift settings"
-msgstr ""
+msgstr "Obre el diàleg de configuració d'inputstream.ffmpegdirect per modificar la configuració dels salts en el temps"
 
 msgctxt "#30004"
 msgid "Download TV guide artwork"
-msgstr ""
+msgstr "Baixa les imatges de la guia de TV"
 
 msgctxt "#30504"
 msgid "Not enabled when remote"
-msgstr ""
+msgstr "No habilitat en remot"
 
 msgctxt "#30040"
 msgid "Connection"
@@ -68,7 +68,7 @@ msgstr "Avançat"
 # empty strings from id 30042 to 30049
 msgctxt "#30050"
 msgid "NextPVR version not supported"
-msgstr ""
+msgstr "Versió de NextPVR no compatible"
 
 msgctxt "#30051"
 msgid "Upgrade to '%s' or higher!"
@@ -100,7 +100,7 @@ msgstr "Repetició (guia)"
 
 msgctxt "#30144"
 msgid "Child recording"
-msgstr ""
+msgstr "Enregistrament fill"
 
 msgctxt "#30145"
 msgid "Repeating (keyword)"
@@ -152,35 +152,35 @@ msgstr "Tot"
 
 msgctxt "#30162"
 msgid "Pre-buffer time in seconds"
-msgstr ""
+msgstr "Temps de precàrrega en segons"
 
 msgctxt "#30163"
 msgid "Enable Wake On LAN"
-msgstr ""
+msgstr "Habilita Wake On LAN"
 
 msgctxt "#30164"
 msgid "Wait for server after wake in seconds"
-msgstr ""
+msgstr "Espera del servidor després de despertar-lo, en segons"
 
 msgctxt "#30165"
 msgid "NextPVR server MAC address"
-msgstr ""
+msgstr "Adreça MAC del servidor NextPVR"
 
 msgctxt "#30166"
 msgid "Failed recordings"
-msgstr ""
+msgstr "Enregistraments fallits"
 
 msgctxt "#30167"
 msgid "Live TV chunk size"
-msgstr ""
+msgstr "Mida dels trossos de la TV en directe"
 
 msgctxt "#30567"
 msgid "Change chunk size for LAN performance"
-msgstr ""
+msgstr "Canvia la mida dels trossos per al rendiment a la LAN"
 
 msgctxt "#30168"
 msgid "Recording chunk size"
-msgstr ""
+msgstr "Mida dels trossos dels enregistraments"
 
 msgctxt "#30170"
 msgid "Refresh cache for channel icons"
@@ -188,275 +188,275 @@ msgstr "Refresca la memòria cau per a les icones dels canals"
 
 msgctxt "#30171"
 msgid "Repeating (advanced)"
-msgstr ""
+msgstr "Repetició (avançat)"
 
 msgctxt "#30172"
 msgid "Live TV method"
-msgstr ""
+msgstr "Mètode de la TV en directe"
 
 msgctxt "#30173"
 msgid "Transcoding profile"
-msgstr ""
+msgstr "Perfil de transcodificació"
 
 msgctxt "#30174"
 msgid "Streaming options"
-msgstr ""
+msgstr "Opcions de transmissió"
 
 msgctxt "#30175"
 msgid "Display and recordings"
-msgstr ""
+msgstr "Visualització i enregistraments"
 
 msgctxt "#30176"
 msgid "Enable direct streams"
-msgstr ""
+msgstr "Habilita les transmissions directes"
 
 msgctxt "#30177"
 msgid "Use legacy (V4) setting"
-msgstr ""
+msgstr "Utilitza la configuració antiga (V4)"
 
 msgctxt "#30178"
 msgid "Include file size with recordings"
-msgstr ""
+msgstr "Inclou la mida del fitxer amb els enregistraments"
 
 msgctxt "#30678"
 msgid "Use file system to get the recording size if available"
-msgstr ""
+msgstr "Utilitza el sistema de fitxers per obtenir la mida de l'enregistrament si està disponible"
 
 msgctxt "#30179"
 msgid "Remote access"
-msgstr ""
+msgstr "Accés remot"
 
 msgctxt "#30180"
 msgid "Single recording display"
-msgstr ""
+msgstr "Visualització d'enregistraments individuals"
 
 msgctxt "#30680"
 msgid "Movies and single episode TV shows display at top level"
-msgstr ""
+msgstr "Mostra les pel·lícules i els programes de TV d'un sol episodi al nivell superior"
 
 msgctxt "#30181"
 msgid "TV guide portrait format"
-msgstr ""
+msgstr "Format vertical de la guia de TV"
 
 msgctxt "#30182"
 msgid "NextPVR server %s:%d"
-msgstr ""
+msgstr "Servidor NextPVR %s:%d"
 
 msgctxt "#30183"
 msgid "Reset channel icon"
-msgstr ""
+msgstr "Restableix la icona del canal"
 
 msgctxt "#30184"
 msgid "Forget recording"
-msgstr ""
+msgstr "Oblida l'enregistrament"
 
 msgctxt "#30185"
 msgid "Update all channels"
-msgstr ""
+msgstr "Actualitza tots els canals"
 
 msgctxt "#30186"
 msgid "Update all channel groups"
-msgstr ""
+msgstr "Actualitza tots els grups de canals"
 
 msgctxt "#30187"
 msgid "Select NextPVR IP address"
-msgstr ""
+msgstr "Selecciona l'adreça IP de NextPVR"
 
 msgctxt "#30188"
 msgid "Show radio channels"
-msgstr ""
+msgstr "Mostra les emissores de ràdio"
 
 msgctxt "#30688"
 msgid "Also use skin settings to control radio main menu display"
-msgstr ""
+msgstr "Utilitza també la configuració de l'aparença per controlar la visualització de la ràdio al menú principal"
 
 msgctxt "#30189"
 msgid "Discovered host"
-msgstr ""
+msgstr "Amfitrió descobert"
 
 msgctxt "#30190"
 msgid "Timeshifting disabled"
-msgstr ""
+msgstr "Salts en el temps inhabilitats"
 
 msgctxt "#30191"
 msgid "%s is not enabled"
-msgstr ""
+msgstr "%s no està habilitat"
 
 msgctxt "#30192"
 msgid "%s is not installed"
-msgstr ""
+msgstr "%s no està instal·lat"
 
 msgctxt "#30193"
 msgid "Show season folders"
-msgstr ""
+msgstr "Mostra les carpetes de temporades"
 
 msgctxt "#30693"
 msgid "Create separate folders for multiple seasons of recordings"
-msgstr ""
+msgstr "Crea carpetes separades per a les diverses temporades dels enregistraments"
 
 msgctxt "#30194"
 msgid "Use backend genre text"
-msgstr ""
+msgstr "Utilitza el text del gènere del dorsal"
 
 msgctxt "#30694"
 msgid "Kodi default is DVB genre text. Default required for Kodi genre search and language translation"
-msgstr ""
+msgstr "El valor predeterminat de Kodi és el text del gènere DVB. Cal el predeterminat per a la cerca per gènere i la traducció d'idioma de Kodi"
 
 msgctxt "#30195"
 msgid "Send Wake On LAN to server"
-msgstr ""
+msgstr "Envia Wake On LAN al servidor"
 
 msgctxt "#30196"
 msgid "Open NextPVR settings"
-msgstr ""
+msgstr "Obre la configuració de NextPVR"
 
 msgctxt "#30197"
 msgid "Show guide cast, director and writer"
-msgstr ""
+msgstr "Mostra el repartiment, el director i el guionista a la guia"
 
 msgctxt "#30198"
 msgid "Display disk space"
-msgstr ""
+msgstr "Mostra l'espai de disc"
 
 msgctxt "#30698"
 msgid "Default: Show the default drive - Span: Sum all drives"
-msgstr ""
+msgstr "Predeterminat: mostra la unitat predeterminada - Abast: suma totes les unitats"
 
 msgctxt "#30199"
 msgid "Override Kodi no timer padding default"
-msgstr ""
+msgstr "Substitueix el valor predeterminat de Kodi de temporitzador sense marge"
 
 msgctxt "#30699"
 msgid "Use NextPVR timer padding when no padding is entered"
-msgstr ""
+msgstr "Utilitza el marge del temporitzador de NextPVR quan no s'introdueix cap marge"
 
 msgctxt "#30200"
 msgid "Store recording resume location in NextPVR"
-msgstr ""
+msgstr "Desa a NextPVR la posició de represa dels enregistraments"
 
 msgctxt "#30700"
 msgid "When disabled resume location and watched status will be managed only in Kodi"
-msgstr ""
+msgstr "Si està inhabilitat, la posició de represa i l'estat de vist només es gestionaran a Kodi"
 
 msgctxt "#30201"
 msgid "Show root directory"
-msgstr ""
+msgstr "Mostra el directori arrel"
 
 msgctxt "#30701"
 msgid "Separate recordings by the NextPVR recording folder"
-msgstr ""
+msgstr "Separa els enregistraments per la carpeta d'enregistraments de NextPVR"
 
 msgctxt "#30202"
 msgid "Channel instance number"
-msgstr ""
+msgstr "Número d'instància del canal"
 
 msgctxt "#30702"
 msgid "Add instance indicators (#) to channel names"
-msgstr ""
+msgstr "Afegeix indicadors d'instància (#) als noms dels canals"
 
 msgctxt "#30203"
 msgid "All channels group"
-msgstr ""
+msgstr "Grup de tots els canals"
 
 msgctxt "#30703"
 msgid "Create an All channels group for this instance"
-msgstr ""
+msgstr "Crea un grup de tots els canals per a aquesta instància"
 
 msgctxt "#30204"
 msgid "Instance number"
-msgstr ""
+msgstr "Número d'instància"
 
 msgctxt "#30205"
 msgid "Instance options"
-msgstr ""
+msgstr "Opcions de la instància"
 
 msgctxt "#30206"
 msgid "Load comskip"
-msgstr ""
+msgstr "Carrega el comskip"
 
 msgctxt "#30706"
 msgid "Read comskip EDL files from backend"
-msgstr ""
+msgstr "Llegeix els fitxers EDL del comskip des del dorsal"
 
 msgctxt "#30207"
 msgid "Update check"
-msgstr ""
+msgstr "Comprovació d'actualitzacions"
 
 msgctxt "#30707"
 msgid "Interval to check for backend changes made outside this Kodi client"
-msgstr ""
+msgstr "Interval per comprovar els canvis fets al dorsal fora d'aquest client de Kodi"
 
 msgctxt "#30208"
 msgid "Every 5 minutes"
-msgstr ""
+msgstr "Cada 5 minuts"
 
 msgctxt "#30209"
 msgid "Recording and timer control"
-msgstr ""
+msgstr "Control d'enregistraments i temporitzadors"
 
 msgctxt "#30709"
 msgid "Manage user rights for recordings and timers"
-msgstr ""
+msgstr "Gestiona els drets d'usuari per als enregistraments i els temporitzadors"
 
 msgctxt "#30210"
 msgid "Real Time"
-msgstr ""
+msgstr "Temps real"
 
 msgctxt "#30211"
 msgid "Timeshift"
-msgstr ""
+msgstr "Salts en el temps"
 
 msgctxt "#30212"
 msgid "Transcoded"
-msgstr ""
+msgstr "Transcodificat"
 
 msgctxt "#30213"
 msgid "Span"
-msgstr ""
+msgstr "Span"
 
 msgctxt "#30214"
 msgid "Full access to recordings and timers"
-msgstr ""
+msgstr "Accés complet als enregistraments i als temporitzadors"
 
 msgctxt "#30215"
 msgid "Play and delete recordings with no timers"
-msgstr ""
+msgstr "Reproduir i eliminar enregistraments, sense temporitzadors"
 
 msgctxt "#30216"
 msgid "Play recordings with no timers"
-msgstr ""
+msgstr "Reproduir enregistraments, sense temporitzadors"
 
 msgctxt "#30217"
 msgid "Live TV only"
-msgstr ""
+msgstr "Només TV en directe"
 
 msgctxt "#30218"
 msgid "Repeating (all episodes)"
-msgstr ""
+msgstr "Repetició (tots els episodis)"
 
 msgctxt "#30219"
 msgid "Download recording poster"
-msgstr ""
+msgstr "Baixa el pòster de l'enregistrament"
 
 msgctxt "#30719"
 msgid "Download backend poster or extract thumbnail from recording"
-msgstr ""
+msgstr "Baixa el pòster del dorsal o extreu una miniatura de l'enregistrament"
 
 msgctxt "#30220"
 msgid "Enable multi-stream recordings"
-msgstr ""
+msgstr "Habilita els enregistraments de múltiples transmissions"
 
 msgctxt "#30720"
 msgid "Extract extra recording metadata from backend"
-msgstr ""
+msgstr "Extreu metadades addicionals dels enregistraments des del dorsal"
 
 msgctxt "#30221"
 msgid "Play and delete recordings only"
-msgstr ""
+msgstr "Només reproduir i eliminar enregistraments"
 
 msgctxt "#30222"
 msgid "Play recordings only"
-msgstr ""
+msgstr "Només reproduir enregistraments"
 
 #~ msgctxt "#30000"
 #~ msgid "NextPVR Hostname"
