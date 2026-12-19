@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: KODI Main\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2026-05-26 09:23+0000\n"
+"PO-Revision-Date: 2026-12-19 11:54+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-pvr-clients/pvr-nextpvr/es_es/>\n"
 "Language: es_es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.5\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "Kodi frontend for the NextPVR"
@@ -51,7 +51,7 @@ msgstr "Abre la ventana de ajustes de inputstream.ffmpegdirect para modificar lo
 
 msgctxt "#30004"
 msgid "Download TV guide artwork"
-msgstr "Descargar arte de Guía de TV"
+msgstr "Descargar arte de guía de TV"
 
 msgctxt "#30504"
 msgid "Not enabled when remote"
@@ -108,7 +108,7 @@ msgstr "Repetición (palabra clave)"
 
 msgctxt "#30150"
 msgid "All Recordings"
-msgstr "Todas las grabaciones"
+msgstr "Todas las Grabaciones"
 
 msgctxt "#30151"
 msgid "1 Recording"
@@ -192,7 +192,7 @@ msgstr "Repetición (avanzado)"
 
 msgctxt "#30172"
 msgid "Live TV method"
-msgstr "Método para TV en Directo"
+msgstr "Método para TV en directo"
 
 msgctxt "#30173"
 msgid "Transcoding profile"
@@ -236,7 +236,7 @@ msgstr "Las películas y episodios únicos se mostrarán arriba del todo"
 
 msgctxt "#30181"
 msgid "TV guide portrait format"
-msgstr "Formato apaisado de la Guía de TV"
+msgstr "Formato retrato de la guía de TV"
 
 msgctxt "#30182"
 msgid "NextPVR server %s:%d"
@@ -260,7 +260,7 @@ msgstr "Actualizar todos los grupos de canales"
 
 msgctxt "#30187"
 msgid "Select NextPVR IP address"
-msgstr "Elija dirección IP de NextPVR"
+msgstr "Seleccionar la dirección IP de NextPVR"
 
 msgctxt "#30188"
 msgid "Show radio channels"
