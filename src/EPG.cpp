@@ -130,7 +130,7 @@ PVR_ERROR EPG::GetEPGForChannel(int channelUid, time_t start, time_t end, kodi::
         broadcast.SetGenreSubType(XMLUtils::GetIntValue(pListingNode, "genre_subtype"));
       }
 
-      NextPVR::GenreBlock genreBlock = { sGenre, broadcast.GetGenreType(), EPG_EVENT_CONTENTMASK_UNDEFINED };
+      NextPVR::GenreBlock genreBlock = { sGenre, broadcast.GetGenreType(), broadcast.GetGenreSubType() };
       if (m_genreMapper.ParseAllGenres(pListingNode, genreBlock))
       {
         broadcast.SetGenreDescription(genreBlock.description);
